@@ -19,7 +19,7 @@
 ### `$ whoami` — Resumen Profesional
 
 ```yaml
-name: "[TU NOMBRE O ALIAS PROFESIONAL]"
+name: "[AndresJustacaro]"
 role: "[EJ. ANALISTA DE CIBERSEGURIDAD / PENTESTER JUNIOR]"
 location: "[CIUDAD, PAÍS — DISPONIBILIDAD REMOTA / HÍBRIDA]"
 core_focus:
