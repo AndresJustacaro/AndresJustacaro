@@ -19,12 +19,12 @@
 ### `$ whoami` — Resumen Profesional
 
 ```yaml
-name: "[AndresJustacaro]"
+name: AndresJustacaro
 role: "[EJ. ANALISTA DE CIBERSEGURIDAD / PENTESTER JUNIOR]"
 location: "[CIUDAD, PAÍS — DISPONIBILIDAD REMOTA / HÍBRIDA]"
 core_focus:
-  - "Auditoría de seguridad web (OWASP Top 10: SQLi, XSS, IDOR, Broken Auth)"
-  - "Reconocimiento de red, escaneo de superficies de ataque y análisis de vulnerabilidades"
-  - "Administración, hardening y escalada de privilegios en entornos Linux"
-  - "Automatización de tareas de seguridad y pruebas de concepto (PoC) en Python y Bash"
+   ‣ "Auditoría de seguridad web (OWASP Top 10: SQLi, XSS, IDOR, Broken Auth)"
+   ‣ "Reconocimiento de red, escaneo de superficies de ataque y análisis de vulnerabilidades"
+   ‣ "Administración, hardening y escalada de privilegios en entornos Linux"
+   ‣ "Automatización de tareas de seguridad y pruebas de concepto (PoC) en Python y Bash"
 summary: "[BREVE DESCRIPCIÓN DE 2 LÍNEAS SOBRE TU ENFOQUE, METODOLOGÍA Y VALOR QUE APORTAS]"
