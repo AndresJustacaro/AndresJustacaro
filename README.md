@@ -1,30 +1,69 @@
-<div align="center">
+# AndresJustacaro — Ethical Hacker & Security Researcher 🛡️
 
-<!-- ENCABEZADO ANIMADO ESTILO TERMINAL -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41¢er=true&vCenter=true&multiline=true&repeat=true&width=750&height=95&lines=%5B+%5D+%5BTU_NOMBRE_O_ALIAS%5D+%7C+Ethical+Hacker+%26+Security+Analyst;%3E_+Offensive+Security+%7C+Pentesting+%7C+Network+%26+Web+Security" alt="Terminal Banner" />
-</a>
+**Penetration Testing** · **Vulnerability Assessment** · **Network & Web Security** · [Ubicación / Remoto]
 
-<p>
-  <img src="https://img.shields.io/badge/Focus-Penetration_Testing-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41" alt="Penetration Testing" />
-  <img src="https://img.shields.io/badge/Standard-OWASP_Top_10-0D1117?style=for-the-badge&logo=owasp&logoColor=00FF41" alt="OWASP Top 10" />
-  <img src="https://img.shields.io/badge/OS-Kali_%7C_Debian_Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41" alt="Linux" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-0D1117?style=for-the-badge&logo=hackthebox&logoColor=00FF41" alt="Status" />
-</p>
+Enfocado en identificar, analizar y documentar vulnerabilidades antes de que sean explotadas. Apasionado por la seguridad ofensiva, el análisis de superficies de ataque y el fortalecimiento de infraestructuras Linux y aplicaciones web.
 
-</div>
+- 🔐 Plataforma / Perfil de labs (HTB / THM): [https://app.hackthebox.com/profile/...](https://app.hackthebox.com)
+- 💼 LinkedIn: [https://linkedin.com/in/tu-perfil](https://linkedin.com/in/tu-perfil)
+- 🌐 Blog / Write-ups: [https://tu-sitio-o-blog.com](https://tu-sitio-o-blog.com)
+- ✉️ Contacto seguro: [tu-correo@ejemplo.com](mailto:tu-correo@ejemplo.com)
 
 ---
 
-### `$ whoami` — Resumen Profesional
+## ⚔️ Arsenal Técnico y Metodología
 
-```yaml
-name: AndresJustacaro
-role: "[EJ. ANALISTA DE CIBERSEGURIDAD / PENTESTER JUNIOR]"
-location: "[CIUDAD, PAÍS — DISPONIBILIDAD REMOTA / HÍBRIDA]"
-core_focus:
-   ‣ "Auditoría de seguridad web (OWASP Top 10: SQLi, XSS, IDOR, Broken Auth)"
-   ‣ "Reconocimiento de red, escaneo de superficies de ataque y análisis de vulnerabilidades"
-   ‣ "Administración, hardening y escalada de privilegios en entornos Linux"
-   ‣ "Automatización de tareas de seguridad y pruebas de concepto (PoC) en Python y Bash"
-summary: "[BREVE DESCRIPCIÓN DE 2 LÍNEAS SOBRE TU ENFOQUE, METODOLOGÍA Y VALOR QUE APORTAS]"
+| Categoría | Herramientas y Tecnologías |
+| :--- | :--- |
+| **Reconocimiento y Escaneo** | Nmap, Shodan, WHOIS, Gobuster, FFUF, Sublist3r, Amass |
+| **Web Application Security** | Burp Suite, OWASP ZAP, SQLMap, Nikto, análisis manual OWASP Top 10 |
+| **Explotación y Post-Explotación** | Metasploit Framework, LinPEAS / WinPEAS, Netcat, Reverse Shells |
+| **Sistemas, Redes y Scripting** | Kali Linux, Debian, Bash, Python (automatización y PoCs), TCP/IP, Packet Tracer |
+| **Criptografía y Privacidad** | VeraCrypt, OpenSSL, análisis de hashes (Hashcat / John the Ripper) |
+
+---
+
+## 🧪 Laboratorios, Write-ups y Proyectos Destacados
+
+### [Nombre del Proyecto / Herramienta de Seguridad]
+*Python / Bash · Seguridad Ofensiva*
+- Herramienta o script desarrollado para automatizar [ej. enumeración de subdominios / escaneo de puertos / validación de cabeceras HTTP].
+- Incluye documentación de instalación, parámetros de uso y mitigaciones recomendadas.
+
+### [Repositorio de Write-ups y Resolución de Máquinas]
+*Hack The Box / TryHackMe / VulnHub*
+- Documentación estructurada paso a paso: **Reconocimiento → Enumeración → Explotación → Escalada de Privilegios → Remediación**.
+- Enfoque en explicar la causa raíz de cada vulnerabilidad (SQLi, XSS, IDOR, malas configuraciones de permisos SUID/sudo).
+
+### [Laboratorio de Auditoría Web / Redes]
+*Entorno controlado en máquina virtual*
+- Simulación de escenarios de ataque y defensa, captura y análisis de tráfico, y redacción de informes ejecutivos y técnicos de vulnerabilidades.
+
+---
+
+## 📜 Certificaciones y Formación Especializada
+
+| Certificación / Credencial | Entidad Emisora | Año | Verificación |
+| :--- | :--- | :---: | :--- |
+| Cybersecurity Analyst Professional Certificate | Google | [2026] | [Ver credencial](https://...) |
+| Cybersecurity Analyst / Security Fundamentals | Microsoft | [2026] | [Ver credencial](https://...) |
+| [Otra certificación: ej. eJPT / CompTIA Security+ / CEH] | [INE / CompTIA / EC-Council] | [Año] | [Ver credencial](https://...) |
+
+---
+
+## 🎓 Educación Académica
+
+- **[Programa universitario en curso o completado, ej. Ingeniería de Sistemas / Tecnología en Desarrollo]** — *[Institución]* ([Año – Actualidad])
+  - *Áreas relevantes:* Redes de computadores, sistemas operativos, programación orientada a objetos y seguridad informática.
+
+---
+
+## 📊 Áreas de Enfoque (OWASP & MITRE ATT&CK)
+
+- **Web Pentesting:** Inyecciones (SQLi, Command Injection), control de acceso roto (IDOR), autenticación y gestión de sesiones.
+- **Infraestructura y Linux:** Enumeración de servicios, análisis de permisos, escalada de privilegios local y hardening básico.
+- **Reporting Técnico:** Traducción de hallazgos técnicos en recomendaciones accionables con evaluación de impacto y severidad (CVSS).
+
+---
+
+> ⚠️ **Aviso Ético:** Todo el código, scripts y documentación alojados en este perfil han sido desarrollados y probados exclusivamente en entornos controlados, laboratorios autorizados y plataformas educativas de ciberseguridad con fines defensivos y de investigación.
